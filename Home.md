@@ -1,7 +1,7 @@
 tested devices : 
 
 - astc :
-    - 
+    - nope ?
 
 - dxt : 
     - Windows XP _(tested on 2017 March)_
@@ -15,7 +15,7 @@ tested devices :
     - Ipad Air WiFi - iOS 10.2.1 _(tested on 2017 March)_
 
 - etc1 : 
-    - 
+    - nope ?
 
 - etc2 :
     - Moto G - Android 5.1 _(tested on 2017 March)_
