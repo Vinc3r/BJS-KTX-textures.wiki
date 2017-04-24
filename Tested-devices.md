@@ -1,12 +1,12 @@
-tested devices : 
+# Tested devices : 
 
 - astc :
     - _nope ?_
 
 - dxt : 
-    - Windows XP _(tested on 2017 March)_
-    - Windows 7 _(tested on 2017 March)_
-    - Windows 10 _(tested on 2017 March)_
+    - Desktop - Windows XP _(tested on 2017 March)_
+    - Desktop - Windows 7 _(tested on 2017 March)_
+    - Desktop - Windows 10 _(tested on 2017 March)_
     - Shield K1 - Android 7.0 _(tested on 2017 March)_
     - Mac - OSX 10.6.8 _(tested on 2017 March)_
     - Mac - OSX 10.12.3 _(tested on 2017 March)_
