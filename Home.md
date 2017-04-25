@@ -2,7 +2,7 @@
 
 - astc :
     - Samsung Galaxy Tab S - Android 6.0.1 _(tested on 2017 April)_
-    - Samsung S7 - Android 6.0.1 _(tested on 2017 April)_
+    - Samsung S7 - Android 7.0 _(tested on 2017 April)_
 
 - dxt : 
     - Desktop - Windows XP _(tested on 2017 March)_
