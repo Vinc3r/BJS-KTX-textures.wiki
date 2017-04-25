@@ -1,7 +1,8 @@
 # Tested devices : 
 
 - astc :
-    - _nope ?_
+    - Samsung Galaxy Tab S - Android 6.0.1 _(tested on 2017 April)_
+    - Samsung S7 - Android 6.0.1 _(tested on 2017 April)_
 
 - dxt : 
     - Desktop - Windows XP _(tested on 2017 March)_
@@ -15,13 +16,10 @@
     - Ipad Air WiFi - iOS 10.2.1 _(tested on 2017 March)_
 
 - etc1 : 
-    - _nope ?_
+    - Samsung Tablet Tab A - Android 6 _(tested on 2017 April)_
 
 - etc2 :
     - Moto G - Android 5.1 _(tested on 2017 March)_
 
 - png :
-    - Samsung Galaxy Tab S - Android 6.0.1 _(tested on 2017 March)_
-    - Samsung Tablet Tab A _(tested on 2017 March)_
-    - Samsung S7 - Android 6.0.1 _(tested on 2017 March)_
     - ZTE Open C - FirefoxOS (B2G 2.1) _(tested on 2017 March)_
