@@ -1,4 +1,6 @@
-# Tested devices : 
+# Tested devices:
+
+[(test page)](https://www.nothing-is-3d.com/tools/babylonJS/ktx-textures/)
 
 - astc :
     - Samsung Galaxy Tab S - Android 6.0.1 _(tested on 2017 April)_
